@@ -67,6 +67,7 @@ import SalarySlip from "./components/ui/SalarySlip"
 import PnrRemovalHistory from "./components/ui/PnrRemovalHistory"
 import GuideLogin from './components/ui/GuideLogin';
 import GuidePanel from './components/ui/GuidePanel';
+import AdminRegisterForm from './components/ui/AdminRegisterForm';
 export default function Routers() {
 
 
@@ -155,6 +156,7 @@ export default function Routers() {
         <Route path="/QCPage" element={<QCPage />} />
         <Route path="/guide-login" element={<GuideLogin />} />
        <Route path="/guide-panel" element={<GuidePanel />} />
+        <Route path="/AdminRegisterForm" element={<AdminRegisterForm />} />
       </Routes>
     </BrowserRouter>
   );
