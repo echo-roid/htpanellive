@@ -217,7 +217,7 @@ export default function Sidebar({ profileselector,SetToggleMenuBar,toggleMenuBar
   };
 
   const renderNavItem = (item, level = 0) => {
-    if (item.hrOnly && !isHr) return null;
+    if (item.hrOnly && !isHrOrAdmin) return null;;
 
     const hasChildren = item.children && item.children.length > 0;
     const sectionKey = item.text.toLowerCase().replace(/\s+/g, '-');
