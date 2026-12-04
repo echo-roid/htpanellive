@@ -53,7 +53,7 @@ export default function Sidebar({ profileselector,SetToggleMenuBar,toggleMenuBar
   const currentPath = location.pathname.toLowerCase();
   const isHrOrAdmin = 
   user?.employee?.designation === 'HR' || 
-  user?.employee?.designation === 'Admin';  
+  user?.employee?.designation === 'admin';  
 
   const [expandedSections, setExpandedSections] = useState({
     profile: currentPath.startsWith('/profile'),
